@@ -30,6 +30,6 @@ I use small exercises to compare how languages handle the same task. For example
 
 ## GitHub stats
 
-![6 project repositories, 17 default branch commits and 7 languages. Java 62.2%, Python 29.8%, C++ 5.9%, other 2.2%.](assets/stats.svg)
+![Public project count, default branch commits and language breakdown](assets/stats.svg)
 
-<sub>26 December 2026 · [Public projects](https://github.com/tasaddaqbinsadiq-debug?tab=repositories) excluding this profile repository. Language shares are based on bytes reported by GitHub.</sub>
+<sub>[Daily refresh](https://github.com/tasaddaqbinsadiq-debug/tasaddaqbinsadiq-debug/actions/workflows/stats.yml) · [Public repositories](https://github.com/tasaddaqbinsadiq-debug?tab=repositories) excluding this profile. Language percentages reflect code size in bytes.</sub>
