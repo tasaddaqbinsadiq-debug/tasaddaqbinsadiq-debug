@@ -1,1 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="202" viewBox="0 0 1000 202" font-family="DejaVu Sans, sans-serif" fill="#f4f8ff"><defs><linearGradient id="bg"><stop stop-color="#0a1426"/><stop offset="1" stop-color="#132b43"/></linearGradient><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#86e1f6" opacity=".19"/></pattern></defs><rect width="1000" height="202" rx="18" fill="url(#bg)"/><text x="40" y="61" font-size="38" fill="#5cf5cc" font-weight="700" text-anchor="start">06</text><text x="40" y="92" font-size="19" fill="#c3d6ec" font-weight="400" text-anchor="start">Project repositories</text><text x="380" y="61" font-size="38" fill="#5cf5cc" font-weight="700" text-anchor="start">17</text><text x="380" y="92" font-size="19" fill="#c3d6ec" font-weight="400" text-anchor="start">Default branch commits</text><text x="756" y="61" font-size="38" fill="#5cf5cc" font-weight="700" text-anchor="start">07</text><text x="756" y="92" font-size="19" fill="#c3d6ec" font-weight="400" text-anchor="start">Languages detected</text><rect x="40" y="119" width="570.2375846771489" height="12" rx="3" fill="#77baff"/><circle cx="46" cy="165" r="6" fill="#77baff"/><text x="62" y="172" font-size="19" fill="#f4f8ff" font-weight="400" text-anchor="start">Java  62.2%</text><rect x="612.2375846771489" y="119" width="272.0157329424052" height="12" rx="3" fill="#5cf5cc"/><circle cx="269" cy="165" r="6" fill="#5cf5cc"/><text x="285" y="172" font-size="19" fill="#f4f8ff" font-weight="400" text-anchor="start">Python  29.8%</text><rect x="886.2533176195541" y="119" width="51.886381710693996" height="12" rx="3" fill="#be9aff"/><circle cx="523" cy="165" r="6" fill="#be9aff"/><text x="539" y="172" font-size="19" fill="#f4f8ff" font-weight="400" text-anchor="start">C++  5.9%</text><rect x="940.139699330248" y="119" width="17.860300669751936" height="12" rx="3" fill="#ffc579"/><circle cx="743" cy="165" r="6" fill="#ffc579"/><text x="759" y="172" font-size="19" fill="#f4f8ff" font-weight="400" text-anchor="start">Other  2.2%</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="202" viewBox="0 0 1000 202" font-family="DejaVu Sans, sans-serif" fill="#f4f8ff">
+<defs><linearGradient id="bg"><stop stop-color="#0a1426"/><stop offset="1" stop-color="#132b43"/></linearGradient></defs>
+<rect width="1000" height="202" rx="18" fill="url(#bg)"/>
+<text x="40" y="61" font-size="38" fill="#5cf5cc" font-weight="700">06</text>
+<text x="40" y="92" font-size="19" fill="#c3d6ec">Project repositories</text>
+<text x="380" y="61" font-size="38" fill="#5cf5cc" font-weight="700">17</text>
+<text x="380" y="92" font-size="19" fill="#c3d6ec">Default branch commits</text>
+<text x="740" y="61" font-size="38" fill="#5cf5cc" font-weight="700">07</text>
+<text x="740" y="92" font-size="19" fill="#c3d6ec">Languages detected</text>
+<rect x="40.00" y="119" width="570.24" height="12" rx="3" fill="#77baff"/>
+<circle cx="46" cy="165" r="6" fill="#77baff"/>
+<text x="62" y="172" font-size="19">Java  62.2%</text>
+<rect x="612.24" y="119" width="272.02" height="12" rx="3" fill="#5cf5cc"/>
+<circle cx="282" cy="165" r="6" fill="#5cf5cc"/>
+<text x="298" y="172" font-size="19">Python  29.8%</text>
+<rect x="886.25" y="119" width="51.89" height="12" rx="3" fill="#be9aff"/>
+<circle cx="518" cy="165" r="6" fill="#be9aff"/>
+<text x="534" y="172" font-size="19">C++  5.9%</text>
+<rect x="940.14" y="119" width="17.86" height="12" rx="3" fill="#ffc579"/>
+<circle cx="754" cy="165" r="6" fill="#ffc579"/>
+<text x="770" y="172" font-size="19">Other  2.2%</text>
+</svg>
